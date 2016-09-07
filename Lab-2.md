@@ -2,6 +2,6 @@
 
 **Class ID:** 2
 
-**Question: **
+**Question:**
 
 **Solution:**
