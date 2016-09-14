@@ -6,6 +6,11 @@
 
 **Solution:** 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
+* I used the following APIs:
+  * [Google Maps Javascript API](https://console.developers.google.com/apis/api/maps_backend/overview?project=my-project-1472773032945&duration=PT1H)
+  * [Google Maps Distance Matrix API](https://console.developers.google.com/apis/api/distance_matrix_backend/overview?project=my-project-1472773032945&duration=PT1H&pli=1)
+  * [Weather Underground API](https://www.wunderground.com/weather/api/d/docs)
+  * [ResponsiveVoice.js API](http://responsivevoice.org/api/)
 * You can view my [Balsamiq](https://balsamiq.com/) wire frames [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/lab-3.pdf) as a .pdf:
 * The following are the screen shots from the Web application.
   * [login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/login.jpg)
