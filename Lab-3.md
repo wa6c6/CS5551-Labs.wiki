@@ -4,7 +4,8 @@
 
 **Question:** Assignment [requirements](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial3/CS5551-Lab3.pdf)
 
-**Solution:** 
+**Solution:**
+
 For this lab I built upon my previous lab and added the required Google OAuth 2.0 authentication API. Additionally I added the Google Distance Matrix API to calculate the distance and duration of the users chosen route. Finally, I added the [ResponsiveVoice.js](http://responsivevoice.org/api/) API to convert the chosen route information (temperatures, route distance and travel duration by car) in to speech.
 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
