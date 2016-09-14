@@ -7,7 +7,7 @@
 **Solution:**
 For this lab I built upon my previous lab and added the required Google OAuth 2.0 authentication API. Additionally I added the [Google Distance Matrix API](https://console.developers.google.com/apis/api/distance_matrix_backend/overview?project=my-project-1472773032945&duration=PT1H&pli=1) to calculate the distance and duration of the users chosen route. Finally, I added the [ResponsiveVoice.js](http://responsivevoice.org/api/) API to convert the chosen route information (temperatures, route distance and travel duration by car) in to speech.
 
-As an example if the user chose the a route from Kansas City, MO to Chicago, IL and the temperature in Kansas City is 80.5 and the temperature in Chicago is 73.4; and the distance between the two cities is 510 miles; and the travel time in an car is 7 hours and 34 minutes the **text-to-speech** would be **"The temperature in Kansas City is  80.5°, and the temperature in Chicago is 73.4°. The distance between these two cities is 510 mi, and your estimated travel time, by car, is 7 hours 34 mins."**
+As an example, if the user chose the a route from Kansas City, MO to Chicago, IL and the temperature in Kansas City is 80.5 and the temperature in Chicago is 73.4; and the distance between the two cities is 510 miles; and the travel time in an car is 7 hours and 34 minutes the **text-to-speech** would be **"The temperature in Kansas City is  80.5°, and the temperature in Chicago is 73.4°. The distance between these two cities is 510 mi, and your estimated travel time, by car, is 7 hours 34 mins."**
 
 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
