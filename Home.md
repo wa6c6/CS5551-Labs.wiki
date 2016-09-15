@@ -2,4 +2,4 @@
 
 **Class ID:** 2
 
-**Welcome to the CS5551-Labs wiki!**
+**Welcome to my CS5551-Labs wiki!**
