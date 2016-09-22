@@ -28,6 +28,9 @@ And the text would be displayed to the screen
 ## Screen Shots
 ***
 ![Login](CS5551-Labs/lab_4/Documentation/login.png)
+
 ![Speech To Text](CS5551-Labs/lab_4/Documentation/speech-to-text.png)
+
 ![Say Something](CS5551-Labs/lab_4/Documentation/say-something.png)
+
 ![Text](CS5551-Labs/lab_4/Documentation/text.png)
