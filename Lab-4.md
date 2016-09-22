@@ -27,6 +27,8 @@ And the text would be displayed to the screen
 
 ## Screen Shots
 ***
+_**Login in with email="admin@whatever.com" and password "admin"**_
+
 ![Login](CS5551-Labs/lab_4/Documentation/login.png)
 
 ![Speech To Text](CS5551-Labs/lab_4/Documentation/speech-to-text.png)
