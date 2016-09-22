@@ -11,7 +11,6 @@ For this lab I built an Android application that converts speech to text. The re
 ***
 The first thing the user would see is the login page:
 ![index](CS5551-Labs/lab_4/Documentation/lab-4_index.pdf)
-
 ## Screen Shots
 ***
 The first thing the user would see
