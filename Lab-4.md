@@ -9,7 +9,8 @@ For this lab I built an Android application that converts speech to text. The re
 
 ## Mockups
 ***
-The first thing the user would see
+The first thing the user would see is the login page:
+![](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/lab-4_index.pdf)
 
 ## Screen Shots
 ***
