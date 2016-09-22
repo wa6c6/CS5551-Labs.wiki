@@ -7,6 +7,8 @@
 **Solution:**
 For this lab I built an Android application that converts speech to text. The requirements for this lab didn't mandate that I had to hook into a 3rd party OAuth, such as Google or Facebook, so I just threw together a quick shell that assumed it would plug into some proprietary OAuth system at a future point. For the speech to text I used [Google RecognizerIntent API](https://developer.android.com/reference/android/speech/RecognizerIntent.html).
 
+_**Login in with email="admin@whatever.com" and password="admin"**_
+
 ## Mockups
 ***
 The first thing the user would see is the login page:
@@ -27,7 +29,7 @@ And the text would be displayed to the screen
 
 ## Screen Shots
 ***
-_**Login in with email="admin@whatever.com" and password "admin"**_
+_**Login in with email="admin@whatever.com" and password="admin"**_
 
 ![Login](CS5551-Labs/lab_4/Documentation/login.png)
 
