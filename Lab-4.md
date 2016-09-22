@@ -9,6 +9,11 @@ For this lab I built an Android application that converts speech to text. The re
 
 ## Mockups
 ***
+The first thing the user would see
+
+## Screen Shots
+***
+The first thing the user would see
 
 As an example, if the user chose the route from Kansas City, MO to Chicago, IL and the temperature in Kansas City is 80.5 and the temperature in Chicago is 73.4; and the distance between the two cities is 510 miles; and the travel time in an car is 7 hours and 34 minutes. The **text-to-speech** would be **"The temperature in Kansas City is  80.5°, and the temperature in Chicago is 73.4°. The distance between these two cities is 510 mi, and your estimated travel time, by car, is 7 hours 34 mins."**
 * I used the following APIs:
