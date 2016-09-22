@@ -13,7 +13,7 @@ _**Login in with email="admin@whatever.com" and password="admin"**_
 ***
 The first thing the user would see is the login page:
 
-![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
+![Login]()
 
 Once they are logged in they would push the microphone and say what they wanted converted to text.
 
@@ -31,10 +31,10 @@ And the text would be displayed to the screen
 ***
 _**Login in with email="admin@whatever.com" and password="admin"**_
 
-![Login](CS5551-Labs/lab_4/Documentation/login.png)
+![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
-![Speech To Text](CS5551-Labs/lab_4/Documentation/speech-to-text.png)
+![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/speech-to-text.png)
 
-![Say Something](CS5551-Labs/lab_4/Documentation/say-something.png)
+![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/say-something.png)
 
-![Text](CS5551-Labs/lab_4/Documentation/text.png)
+![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/text.png)
