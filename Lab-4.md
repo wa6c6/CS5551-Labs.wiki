@@ -17,9 +17,12 @@ Once they are logged in they would push the microphone and say what they wanted 
 
 ![Speech To Text](CS5551-Labs/lab_4/Documentation/lab-4_speech_to_text.pdf)
 
-They would speek into their phone
+They would speak into their phone
 
 ![Say Something](CS5551-Labs/lab_4/Documentation/lab-4_say_something.pdf)
+
+And the text would be displayed to the screen
+![Text](CS5551-Labs/lab_4/Documentation/lab-4_text.pdf)
 
 
 ## Screen Shots
