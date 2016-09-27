@@ -31,6 +31,8 @@ _**Enter your Google username/password:**_
 _**Mashup Page:**_
 ![mashup](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mashup.jpg)
 
+_**Enter your start and end cities:**_
 ![mashup 2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mashup-2.jpg)
 
+_**Click on :**_
 ![mashup 3](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mashup-3.jpg)
