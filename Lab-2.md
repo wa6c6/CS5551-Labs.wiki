@@ -5,7 +5,7 @@
 **Question:** Lab 2 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial2/CS5551-Lab2.pdf).
 
 **Solution:** 
-For this lab I built a simple web app that allows a user to enter in a start and end location, and using the Google maps API, map out a route from the start to the end.
+For this lab I built a simple web app that allows a user to enter in a start and end location, and map out a route (using the Google maps API) from the start to the end. Additionally a registration page was created that uses HTML5 Local Storage to persist the data locally within the user's browser.
 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
 
@@ -22,7 +22,6 @@ If the user chooses the "Login" button they will be directed to the maps page an
 
 The user will see the route from their start to their destination location, along with the temperatures at each point:
 ![home route](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-home-route.png)
-
 
 ## Screen Shots
 ***
