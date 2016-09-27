@@ -9,6 +9,10 @@ For this lab I built a simple web app that allows a user to enter in a start and
 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
 
+* I used the following APIs:
+  * [Google Maps Javascript API](https://console.developers.google.com/apis/api/maps_backend/overview?project=my-project-1472773032945&duration=PT1H)
+  * [Weather Underground API](https://www.wunderground.com/weather/api/d/docs)
+
 ## Mockups
 ***
 The first thing the user would see is the login page:
