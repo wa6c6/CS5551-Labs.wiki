@@ -12,16 +12,16 @@ For this lab I built a simple web app that allows a user to enter in a start and
 ## Mockups
 ***
 The first thing the user would see is the login page:
-![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-login.jpg)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-login.png)
 
 If the user chooses the "Register" button they will be directed to the register page where they will be prompted to enter some basic information:
-![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-register.jpg)
+![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-register.png)
 
 If the user chooses the "Login" button they will be directed to the maps page and prompted to enter a start an end locations: 
-![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-home.jpg)
+![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-home.png)
 
 The user will see the route from their start to their destination location, along with the temperatures at each point:
-![home route](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-home-route.jpg)
+![home route](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-home-route.png)
 
 
 ## Screen Shots
