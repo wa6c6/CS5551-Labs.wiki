@@ -34,8 +34,4 @@ _**Login in with email="admin@whatever.com" and password="admin"**_
 
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
-![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/speech-to-text.png)
 
-![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/say-something.png)
-
-![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/text.png)
