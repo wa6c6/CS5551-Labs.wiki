@@ -34,13 +34,16 @@ _**Login in with email="admin@whatever.com" and password="admin"**_
 
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
+
 _**Tap the mic and start speaking:**_
 
 ![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/speech-to-text.png)
 
+
 _**Speak:**_
 
 ![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/say-something.png)
+
 
 _**Resulting text:**_
 
