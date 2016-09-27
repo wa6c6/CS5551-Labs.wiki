@@ -18,7 +18,11 @@ As an example, if the user chose the route from Kansas City, MO to Chicago, IL a
 
 ## Mockups
 ***
-* You can view my [Balsamiq](https://balsamiq.com/) wire frames [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/lab-3.pdf) as a .pdf:
+
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-login.png)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-google-login.png)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup.png)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup-tts.png)
 
 ## Screen Shots
 ***
