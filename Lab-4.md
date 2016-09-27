@@ -24,6 +24,7 @@ They would speak into their phone
 ![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-say_something.png)
 
 And the text would be displayed to the screen
+
 ![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-text.png)
 
 
