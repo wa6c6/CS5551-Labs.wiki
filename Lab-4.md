@@ -32,18 +32,16 @@ And the text would be displayed to the screen
 ***
 _**Login in with email="admin@whatever.com" and password="admin"**_
 
-Login:
-
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
-Tap the mic and start speaking:
+_**Tap the mic and start speaking:**_
 
 ![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/speech-to-text.png)
 
-Speak:
+_**Speak:**_
 
 ![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/say-something.png)
 
-Resulting text:
+_**Resulting text:**_
 
 ![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/text.png)
