@@ -2,7 +2,7 @@
 
 **Class ID:** 2
 
-**Question:** Assignment [requirements](https://dl.dropboxusercontent.com/u/375355/CS5551-Fall2016/Tutorial4/CS5551-Lab4.pdf)
+**Question:** Lab 4 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/CS5551-Fall2016/Tutorial4/CS5551-Lab4.pdf).
 
 **Solution:**
 For this lab I built an Android application that converts speech to text. The requirements for this lab didn't mandate that I had to hook into a 3rd party OAuth, such as Google or Facebook, so I just threw together a quick shell that assumed it would plug into some proprietary OAuth system at a future point. For the speech to text I used [Google RecognizerIntent API](https://developer.android.com/reference/android/speech/RecognizerIntent.html).
