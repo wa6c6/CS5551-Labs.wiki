@@ -25,8 +25,10 @@ As an example, if the user chose the route from Kansas City, MO to Chicago, IL a
 _**Login:**_
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/login.jpg)
 
+_**Enter your Google username/password:**_
 ![Google login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/login-2.jpg)
 
+_**Mashup Page:**_
 ![mashup](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mashup.jpg)
 
 ![mashup 2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mashup-2.jpg)
