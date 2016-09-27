@@ -28,7 +28,7 @@ The user will need to enter their Google username/password:
 The user can enter a start and end location on the Google map:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup.png)
 
-The user can click "Text-To-Speech" to here the temperatures at the start and end locations, the distance between between the location in miles, and the approximate travel time by car:
+The user can click "Text-To-Speech" to hear the temperatures at the start and end locations, the distance between between the location in miles, and the approximate travel time by car:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup-tts.png)
 
 ## Screen Shots
