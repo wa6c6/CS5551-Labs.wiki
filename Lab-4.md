@@ -32,14 +32,18 @@ And the text would be displayed to the screen
 ***
 _**Login in with email="admin@whatever.com" and password="admin"**_
 
-The actual the login page:
+Login:
 
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
-The acutal 
+Tap the mic and start speaking:
 
 ![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/speech-to-text.png)
 
+Speak:
+
 ![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/say-something.png)
+
+Resulting text:
 
 ![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/text.png)
