@@ -32,6 +32,7 @@ And the text would be displayed to the screen
 ***
 _**Login in with email="admin@whatever.com" and password="admin"**_
 
+The actual the login page:
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/login.png)
 
 
