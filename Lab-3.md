@@ -2,7 +2,7 @@
 
 **Class ID:** 2
 
-**Question:** Assignment [requirements](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial3/CS5551-Lab3.pdf)
+**Question:** Lab 3 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial3/CS5551-Lab3.pdf).
 
 **Solution:**
 For this lab I built upon my previous lab and added the required Google OAuth 2.0 authentication API. Additionally I added the [Google Distance Matrix API](https://console.developers.google.com/apis/api/distance_matrix_backend/overview?project=my-project-1472773032945&duration=PT1H&pli=1) to calculate the distance and duration of the users chosen route. Finally, I added the [ResponsiveVoice.js](http://responsivevoice.org/api/) API to convert the chosen route information (temperatures, route distance and travel duration by car) in to speech.
