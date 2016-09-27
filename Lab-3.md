@@ -19,9 +19,16 @@ As an example, if the user chose the route from Kansas City, MO to Chicago, IL a
 ## Mockups
 ***
 
+The first thing the user would see is the login page:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-login.png)
+
+The user will need to enter their Google username/password:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-google-login.png)
+
+The user can enter a start and end location on the Google map:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup.png)
+
+The user can click "Text-To-Speech" to here the temperatures at the start and end locations, the distance between between the location in miles, and the approximate travel time by car:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_3/Documentation/mockup-mashup-tts.png)
 
 ## Screen Shots
