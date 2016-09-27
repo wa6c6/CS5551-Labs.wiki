@@ -17,14 +17,14 @@ The first thing the user would see is the login page:
 
 Once they are logged in they would push the microphone and say what they wanted converted to text.
 
-![Speech To Text](CS5551-Labs/lab_4/Documentation/lab-4_speech_to_text.pdf)
+![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-speech_to_text.png)
 
 They would speak into their phone
 
-![Say Something](CS5551-Labs/lab_4/Documentation/lab-4_say_something.pdf)
+![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-say_something.png)
 
 And the text would be displayed to the screen
-![Text](CS5551-Labs/lab_4/Documentation/lab-4_text.pdf)
+![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-text.png)
 
 
 ## Screen Shots
