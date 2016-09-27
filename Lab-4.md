@@ -10,21 +10,17 @@ For this lab I built an Android application that converts speech to text. The re
 ## Mockups
 ***
 The first thing the user would see is the login page:
-
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-index.png)
 
 Once they are logged in they would push the microphone and say what they wanted converted to text.
-
 ![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-speech_to_text.png)
 
 They would speak into their phone
-
 ![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-say_something.png)
 
 And the text would be displayed to the screen
-
 ![Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_4/Documentation/mockup-text.png)
- 
+
 ## Screen Shots
 ***
 _**Login in with email="admin@whatever.com" and password="admin"**_
