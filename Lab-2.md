@@ -5,7 +5,7 @@
 **Question:** Lab 2 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial2/CS5551-Lab2.pdf).
 
 **Solution:** 
-For this lab I built a simple web app that allows a user to enter in a start and end location, and map out a route (using the Google maps API) from the start to the end. Additionally a registration page was created that uses HTML5 Local Storage to persist the data locally within the user's browser.
+For this lab I built a simple web app that allows a user to enter in a start and end location, map out a route (using the Google maps API), and display the temperatures each location. Additionally a registration page was created that uses HTML5 Local Storage to persist the data locally within the user's browser.
 
 * I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/) and [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine.
 
@@ -14,7 +14,7 @@ For this lab I built a simple web app that allows a user to enter in a start and
 The first thing the user would see is the login page:
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-login.png)
 
-If the user chooses the "Register" button they will be directed to the register page where they will be prompted to enter some basic information:
+If the user chooses the "Register" button they will be directed to the register page where they will be prompted to enter some basic information (stored in HTML5 Local Storage):
 ![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/mockup-register.png)
 
 If the user chooses the "Login" button they will be directed to the maps page and prompted to enter a start an end locations: 
