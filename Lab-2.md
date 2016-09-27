@@ -34,5 +34,5 @@ _**Login:**_
 _**Register:**_
 ![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/registration.jpg)
 
-_**Enter Start and End locations:**_
+_**Enter Start and End locations and click "Submit":**_
 ![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_2/Documentation/home.jpg)
