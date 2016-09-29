@@ -14,3 +14,13 @@ Note: Having never used Angular.js before it took me longer than expected to get
 
 ## Screen Shots
 ***
+
+![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/login.png)
+
+_**View Points of Interest:**_
+
+![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
+
+_**Register:**_
+
+![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
