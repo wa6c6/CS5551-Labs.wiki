@@ -11,6 +11,17 @@ Note: Having never used Angular.js before it took me longer than expected to get
 
 ## Mockups
 ***
+The first thing the user would see is the login page:
+
+![index](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/index.png)
+
+If they selected "Login":
+
+![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/home.png)
+
+If they selected "Register":
+
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/reg.png)
 
 ## Screen Shots
 ***
@@ -19,8 +30,8 @@ Note: Having never used Angular.js before it took me longer than expected to get
 
 _**View Points of Interest:**_
 
-![Speech To Text](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
+![Points of Interest](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
 
 _**Register:**_
 
-![Say Something](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
