@@ -9,11 +9,11 @@ For this lab I built an android application that allows the user to select a pro
 
 ## Mockups
 ***
-The first thing the user would see is the **login **page:
+The first thing the user would see is the **login** page:
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_login.png)
 
-Next they can click on the **camera **icon to set their profile pic:
+Next they can click on the **camera** icon to set their profile pic:
 
 ![select profile pic](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_select_input.png)
 
@@ -25,7 +25,7 @@ After they select the pic they want it will take them back to the **"Login"** sc
 
 ![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
 
-Had the user chose instead to take a profile pic using their devices **camera **they would have been taken to their camera app:
+Had the user chose instead to take a profile pic using their devices **camera** they would have been taken to their camera app:
 
 ![take photo](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_take_photo.png)
 
