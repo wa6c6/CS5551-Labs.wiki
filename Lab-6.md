@@ -40,12 +40,30 @@ Once the user clicks **"Sign Up"** they would be directed to the map, where it w
 ## Screen Shots
 ***
 
-![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/login.png)
+**Login** page:
 
-_**View Points of Interest:**_
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/login.png)
 
-![Points of Interest](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
+Select profile pic by clicking on camera icon:
 
-_**Register:**_
+![select profile pic](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/select_input.png)
 
-![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
+If they chose **"Gallery"** they will be taken to their photo gallery where they can select a pic:
+
+![gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/select_photo.png)
+
+After they select the pic they want it will take them back to the **"Login"** screen with the updated pic:
+
+![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
+
+Had the user chose instead to take a profile pic using their devices **camera** they would have been taken to their camera app:
+
+![take photo](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_take_photo.png)
+
+Regardless of how the user chose to set their profile pic they would need to fill out their information like so:
+
+![update profile and login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_profile_pic_and_login.png)
+
+Once the user clicks **"Sign Up"** they would be directed to the map, where it would display their current location with the map marker being their profile pic:
+
+![map](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_map.png)
