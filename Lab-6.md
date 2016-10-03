@@ -11,15 +11,24 @@ For this lab I built an android application that allows the user to select a pro
 ***
 The first thing the user would see is the login page:
 
-![index](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/index.png)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_login.png)
 
-If they selected "Login":
+Next they can click on the *camera* icon to set their profile pic:
 
-![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/home.png)
+![select profile pic](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_select_input.png)
 
-If they selected "Register":
+If they select "Gallery" it will take them to their photo gallery where they can pick a profile pic:
 
-![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/reg.png)
+![gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_gallery.png)
+
+After they select the pic they want it will take them back to the "Login" screen with the updated pic:
+
+![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
+
+The user could have also decided to take a new pic using their devices camera:
+
+![gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
+
 
 ## Screen Shots
 ***
