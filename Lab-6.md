@@ -44,25 +44,25 @@ Once the user clicks **"Sign Up"** they would be directed to the map, where it w
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/login.png)
 
-Select profile pic by clicking on camera icon:
+Select profile pic by clicking on **camera** icon:
 
 ![select profile pic](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/select_input.png)
 
-If they chose **"Gallery"** they will be taken to their photo gallery where they can select a pic:
+If they chose **GALLERY** they will be taken to their photo gallery where they can select a pic:
 
 ![gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/select_photo.png)
 
-After they select the pic they want it will take them back to the **"Login"** screen with the updated pic:
+After they select a pic it takes them back to the **Login** screen with the updated pic:
 
-![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
+![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/updated_profile_pic.png)
 
-Had the user chose instead to take a profile pic using their devices **camera** they would have been taken to their camera app:
+The user can also choose to take a new profile pic using their devices **camera**:
 
-![take photo](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_take_photo.png)
+![take photo](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/take_photo.png)
 
 Regardless of how the user chose to set their profile pic they would need to fill out their information like so:
 
-![update profile and login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_profile_pic_and_login.png)
+![update profile and login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/updated_profile_pic_and_login.png)
 
 Once the user clicks **"Sign Up"** they would be directed to the map, where it would display their current location with the map marker being their profile pic:
 
