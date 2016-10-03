@@ -64,6 +64,6 @@ Regardless of how the user chose to set their profile pic they would need to fil
 
 ![update profile and login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/updated_profile_pic_and_login.png)
 
-Once the user clicks **"Sign Up"** they would be directed to the map, where it would display their current location with the map marker being their profile pic:
+Once the user clicks **Sign Up** they are directed to the map where it displays their current location on the map, and the map marker is their profile pic:
 
-![map](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_map.png)
+![map](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/map.png)
