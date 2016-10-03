@@ -25,10 +25,17 @@ After they select the pic they want it will take them back to the "Login" screen
 
 ![updated login with gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
 
-The user could have also decided to take a new pic using their devices camera:
+Had the user chose instead to take a profile pic using their devices camera they would have been taken to their camera app:
 
-![gallery](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_with_gallery_pic.png)
+![take photo](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_take_photo.png)
 
+Regardless of which way the user chose to set their profile pic they would need to fill out their information like so:
+
+![update profile and login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_updated_profile_pic_and_login.png)
+
+Once the user clicks "Sign Up" they would be directed to the map, where it would display their current location with the map marker being their profile pic:
+
+![map](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_6/Documentation/mock_map.png)
 
 ## Screen Shots
 ***
