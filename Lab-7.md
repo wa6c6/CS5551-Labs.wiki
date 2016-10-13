@@ -13,15 +13,19 @@ The first thing the user would see is the login page. As you can see I added an 
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-login.png)
 
-If they select **About** it will take them to a page that display the application name
+If they select **About** it will take them to a page that display the **application name**, **version** and **build**:
 
-If they selected "Login":
+![about](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-about.png)
 
-![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/home.png)
+**NOTE:** The rest of the mockups will be identical to Lab 5().
+
+If they selected **Login**:
+
+![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-home.png)
 
 If they selected "Register":
 
-![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/reg.png)
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-register.png)
 
 ## Screen Shots
 ***
