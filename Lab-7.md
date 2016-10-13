@@ -21,7 +21,7 @@ If they selected **Login**:
 
 ![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-home.png)
 
-If they selected "Register":
+If they selected **Register**:
 
 ![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-register.png)
 
@@ -29,6 +29,8 @@ If they selected "Register":
 ***
 
 ![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login.png)
+
+_**About:**_
 
 ![About](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/about.png)
 
