@@ -41,3 +41,11 @@ _**View Points of Interest:**_
 _**Register:**_
 
 ![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/register.png)
+
+## YSlow Shots
+***
+
+_**Login:**_
+![Login1](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login-yslow-1.png)
+![Login2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login-yslow-2.png)
+
