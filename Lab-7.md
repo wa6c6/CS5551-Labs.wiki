@@ -1,0 +1,37 @@
+**Name:** Wayne Aulner
+
+**Class ID:** 2
+
+**Question:** Lab 7 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial7/CS551_Lab7.pdf).
+
+**Solution:**
+As instructed in the requirements, this lab simply extends Lab 5 with the addition of a [Corodova](https://cordova.apache.org/plugins/?platforms=cordova-android) plugin. The plugin I used was the [$cordovaAppVersion](http://ngcordova.com/docs/plugins/appVersion/). It reads the version of my app from the build settings and display them on a page.
+
+## Mockups
+***
+The first thing the user would see is the login page. As you can see I added an "about" link that will take the user to the **About** page:
+
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-login.png)
+
+If they select **About** it will take them to a page that display the application name
+
+If they selected "Login":
+
+![home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/home.png)
+
+If they selected "Register":
+
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/reg.png)
+
+## Screen Shots
+***
+
+![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/login.png)
+
+_**View Points of Interest:**_
+
+![Points of Interest](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
+
+_**Register:**_
+
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
