@@ -49,3 +49,14 @@ _**Login:**_
 ![Login1](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login-yslow-1.png)
 ![Login2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login-yslow-2.png)
 
+_**About:**_
+![About1](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/about-yslow-1.png)
+![About2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/about-yslow-2.png)
+
+_**Home:**_
+![Home1](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/map-yslow-1.png)
+![Home2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/map-yslow-2.png)
+
+_**Register:**_
+![Register1](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/reg-yslow-1.png)
+![Register2](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/reg-yslow-2.png)
