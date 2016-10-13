@@ -9,15 +9,13 @@ As instructed in the requirements, this lab simply extends Lab 5 with the additi
 
 ## Mockups
 ***
-The first thing the user would see is the login page. As you can see I added an "about" link that will take the user to the **About** page:
+The first thing the user would see is the **Login** page: (_As you can see I added an "about" link that will take the user to the **About** page.)_
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-login.png)
 
 If they select **About** it will take them to a page that display the **application name**, **version** and **build**:
 
 ![about](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/mock-about.png)
-
-**NOTE:** The rest of the mockups will be identical to Lab 5().
 
 If they selected **Login**:
 
@@ -30,12 +28,14 @@ If they selected "Register":
 ## Screen Shots
 ***
 
-![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/login.png)
+![Login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/login.png)
+
+![About](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/about.png)
 
 _**View Points of Interest:**_
 
-![Points of Interest](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/mashup.png)
+![Points of Interest](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/home.png)
 
 _**Register:**_
 
-![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_5/Documentation/register.png)
+![Register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/register.png)
