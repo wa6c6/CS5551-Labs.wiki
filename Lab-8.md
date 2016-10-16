@@ -31,3 +31,18 @@ _**Client:**_
 
 ## Screen Shots
 ***
+
+_**Service A (no parameter):**_
+![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-a.png)
+
+_**Service A (parameter):**_
+![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-a-boomerang.png)
+
+_**Service B (no parameter):**_
+![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-b.png)
+
+_**Service B (parameter):**_
+![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-b-boomerang.png)
+
+_**Client:**_
+![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/client.png)
