@@ -18,13 +18,16 @@ _**Service A (no parameter):**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-a.png)
 
 _**Service A (parameter):**_
-![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-a-param.png)
+![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-a-param.png)
 
 _**Service B (no parameter):**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-b.png)
 
 _**Service B (parameter):**_
-![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-b-param.png)
+![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-b-param.png)
+
+_**Client:**_
+![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-client.png)
 
 ## Screen Shots
 ***
