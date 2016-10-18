@@ -6,6 +6,8 @@
 
 **Solution:**
 As instructed in the requirements I created two REST services and a client that aggregates the results from a call to each of them. Additionally I wrote 5 JUnits each for the REST service.
+* REST Service-A - Takes in a string parameter, calls a function that counts the consonants (case insensitive) in the string and returns that in a JSON object. For example if "waYnE" is passed in the resulting JSON object would be:
+** "{ consonantCount: 3}"
 
 The REST services I wrote are Service-A and Service-B, and both respond with **JSON** objects.  **Service-A** has two endpoints, the default returns the JSON object "{ value: 'Hello' }" and the other takes in a string parameter, passed in on the URL by the user, and simply returns that value back to the user. For instance, if the user added "../boomerang" to the URL the response would be a JSON object { value: 'boomerang' }.  **Service-B** also has two endpoints, the default returns the JSON object "{ value: 'World!' }" and the other also returns a string parameter, passed in on the URL by the user, just like Service-A.  The client I wrote simply makes a call to each of these REST services, without a URL parameter, and aggregates the JSON responses. 
 
