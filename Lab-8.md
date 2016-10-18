@@ -14,17 +14,11 @@ The REST services I wrote are Service-A and Service-B, and both respond with **J
 
 ## Mockups
 ***
-_**Service A (no parameter):**_
+_**Service A:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-a.png)
 
-_**Service A (parameter):**_
-![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-a-param.png)
-
-_**Service B (no parameter):**_
+_**Service B:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-b.png)
-
-_**Service B (parameter):**_
-![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-service-b-param.png)
 
 _**Client:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/mock-client.png)
@@ -32,17 +26,11 @@ _**Client:**_
 ## Screen Shots
 ***
 
-_**Service A (no parameter):**_
+_**Service A:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-a.png)
 
-_**Service A (parameter):**_
-![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-a-boomerang.png)
-
-_**Service B (no parameter):**_
+_**Service B:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-b.png)
-
-_**Service B (parameter):**_
-![param](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/service-b-boomerang.png)
 
 _**Client:**_
 ![default](https://github.com/wa6c6/CS5551-Labs/blob/master/lab-8/Documentation/client.png)
