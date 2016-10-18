@@ -9,11 +9,11 @@ As instructed in the requirements I created two REST services and a client that 
 
 * REST Service-A - Takes in a string parameter, calls a function that counts the **consonants** (case insensitive) in the string and returns the count in a **JSON** object. For example if "waYnE" is passed in the resulting JSON object would be:
   * "{ consonantCount: 3}"
-* REST Service-b - Takes in a string parameter, calls a function that counts the **vowels** (case insensitive) in the string and returns the count in a **JSON** object. For example if "waYnE" is passed in the resulting JSON object would be:
+* REST Service-B - Takes in a string parameter, calls a function that counts the **vowels** (case insensitive) in the string and returns the count in a **JSON** object. For example if "waYnE" is passed in the resulting JSON object would be:
   * "{ consonantCount: 2}"
 * My Client - Prompts the user for a text value and then calls Service-A followed by Service-B and outputs the consonant and vowel counts for the input. 
 
-Te
+**Technology Used:**
 * I used [WebSphere Liberty](https://developer.ibm.com/wasdev/websphere-liberty/) for the **REST Services**, as was demonstrated in class in the tutorial.
 * For the **client** I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/), the [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine, and [REST Client for Node.js](https://www.npmjs.com/package/node-rest-client) to make the REST calls.
 
