@@ -14,7 +14,7 @@ As instructed in the requirements I created two REST services and a client that 
 * My Client - Prompts the user for a text value and then calls Service-A followed by Service-B and outputs the consonant and vowel counts for the input. 
 
 **Technology Used:**
-* I used [WebSphere Liberty](https://developer.ibm.com/wasdev/websphere-liberty/) for the **REST Services**, as was demonstrated in class in the tutorial.
+* I used [WebSphere Liberty](https://developer.ibm.com/wasdev/websphere-liberty/) for the **REST Services**, as was demonstrated during the in-class tutorial.
 * For the **client** I used the [Express](https://expressjs.com/) Web Framework for [Node.js](https://nodejs.org/en/), the [Hogan-Express](https://www.npmjs.com/package/hogan-express) template engine, and [REST Client for Node.js](https://www.npmjs.com/package/node-rest-client) to make the REST calls.
 
 ## Mockups
