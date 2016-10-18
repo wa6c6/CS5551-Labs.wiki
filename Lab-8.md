@@ -5,12 +5,12 @@
 **Question:** Lab 8 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial8/CS5551-Lab8.pdf).
 
 **Solution:**
-As instructed in the requirements I created two REST services and a client that aggregates the results from a call to each of them. Additionally I wrote **5** JUnits each for the REST service.
+As instructed in the requirements I created two REST services and a client that aggregates the results from a call to each of them. Additionally I wrote **5** JUnits for each REST service.
 
 * REST Service-A - Takes in a string parameter, calls a function that counts the **consonants** (case insensitive) in the string and returns the count in a **JSON** object. For example if "waYnE" is passed in the resulting JSON object would be:
   * "{ consonantCount: 3}"
 * REST Service-B - Takes in a string parameter, calls a function that counts the **vowels** (case insensitive) in the string and returns the count in a **JSON** object. For example if "waYnE" is passed in the resulting JSON object would be:
-  * "{ consonantCount: 2}"
+  * "{ vowelCount: 2}"
 * My Client - Prompts the user for a text value and then calls Service-A followed by Service-B and outputs the consonant and vowel counts for the input. 
 
 **Technology Used:**
