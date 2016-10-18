@@ -5,7 +5,7 @@
 **Question:** Lab 8 requirements can be found [here](https://dl.dropboxusercontent.com/u/375355/cs5551-fall2016/Tutorial8/CS5551-Lab8.pdf).
 
 **Solution:**
-As instructed in the requirements I created two REST services and a client that aggregates the results from a call to each of them. Additionally I wrote two JUnits each for the REST services.
+As instructed in the requirements I created two REST services and a client that aggregates the results from a call to each of them. Additionally I wrote 5 JUnits each for the REST service.
 
 The REST services I wrote are Service-A and Service-B, and both respond with **JSON** objects.  **Service-A** has two endpoints, the default returns the JSON object "{ value: 'Hello' }" and the other takes in a string parameter, passed in on the URL by the user, and simply returns that value back to the user. For instance, if the user added "../boomerang" to the URL the response would be a JSON object { value: 'boomerang' }.  **Service-B** also has two endpoints, the default returns the JSON object "{ value: 'World!' }" and the other also returns a string parameter, passed in on the URL by the user, just like Service-A.  The client I wrote simply makes a call to each of these REST services, without a URL parameter, and aggregates the JSON responses. 
 
