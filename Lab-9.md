@@ -11,12 +11,13 @@ Client
 * Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
 * I used [Node REST Client](https://www.npmjs.com/package/node-rest-client) to make the REST call to my Private REST Server.
 
-The **"private" server** I created accepts a JSON request ([see example] (https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/server-request.json)) containing an **English** word or phrase. It makes REST calls to two public REST services. The first call is to Nutrino's [Bad Word Filter API](https://market.mashape.com/neutrinoapi/bad-word-filter) to see if the word or phrase contains any "bad" words.  If any are found they are converted to a string of "\*" characters.  The second call, takes the resulting "clean" word or phrase and calls a REST instance of [IBM's Watson Development Cloud - Language Translator] (http://www.ibm.com/watson/developercloud/language-translator.html), which translates the English word or phrase into **Spanish**.  The server replies to the client with a JSON reply ([see example] (https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/server-reply.json)).
+The **"private" server** I created accepts a JSON request ([see example] (https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/server-request.json)) containing an **English** word or phrase. It makes REST calls to two public REST services. The first call is to Nutrino's [Bad Word Filter](https://market.mashape.com/neutrinoapi/bad-word-filter) REST service to see if the word or phrase contains any "bad" words.  If any are found they are converted to a string of "\*" characters.  The second call, takes the resulting "clean" word or phrase and calls a REST instance of [IBM's Watson Development Cloud - Language Translator] (http://www.ibm.com/watson/developercloud/language-translator.html), which translates the English word or phrase into **Spanish**.  The server replies to the client with a JSON reply ([see example] (https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/server-reply.json)).
 
 Private REST Server
 * Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
 * I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make my 2 REST calls.
 
+**NOTE:** Nutrino's Bad Word Filter REST Service only allows 25 hits per day for free, and IBMs Watson Language Translator only 250,000 characters.
 
 ## Mockups
 ***
