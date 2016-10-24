@@ -5,14 +5,14 @@
 **Question:** Lab 9 requirements can be found [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/CS5551-Lab9.docx).
 
 **Solution:**
-I created a server that will accept a JSON object containing a word or phrase, make a call to the ? Api to see if it contains any "bad" words.  Any "bad" words will be converted to a string of "*" characters.
+I created a "private" server that accepts a [JSON request] () containing an *English* word or phrase. It makes to REST calls. The first calls Nutrino's [Bad Word Filter API](https://market.mashape.com/neutrinoapi/bad-word-filter) to see if the word or phrase contains any "bad" words (If any are found they are converted to a string of "*" characters).  The second, takes the resulting word or phrase and calls a REST instance of [IBM's Watson Development Cloud - Language Translator] (http://www.ibm.com/watson/developercloud/language-translator.html), which translates the English word or phrase into *Spanish*.  The server replies with the following 
 
-Server
-* Per the requirements - I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
+Private REST Server
+* Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
 * I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make my 2 REST calls.
 
 Client
-* I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
+* Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
 * I used [Node REST Client](https://www.npmjs.com/package/node-rest-client) to make the REST call to my Server.
 
 ## Mockups
