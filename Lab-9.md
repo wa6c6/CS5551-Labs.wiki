@@ -27,7 +27,7 @@ To translate to Spanish the user just needs to enter the word or phrase and clic
 
 ![translate](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-translate.png)
 
-If the user enters a "bad" word it will appear as a series of "*" in the output:
+If the user enters a "bad" word it will appear as a series of "\*" in the output:
 
 ![translate-bad](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-translate-bad-word.png)
 
