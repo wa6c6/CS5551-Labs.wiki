@@ -33,4 +33,4 @@ _**Translate:**_
 
 _**Translate Bad Word:**_
 
-![translate-bad](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_7/Documents/translate-bad.png)
+![translate-bad](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/translate-bad-word.png)
