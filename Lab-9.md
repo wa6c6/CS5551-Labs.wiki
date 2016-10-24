@@ -5,8 +5,11 @@
 **Question:** Lab 9 requirements can be found [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/CS5551-Lab9.docx).
 
 **Solution:**
+I create a server that will call the ? Api and ? API .
+
 For my server (per the requirements) I used [node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express). Additionally I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make the 2 REST calls that the requirements specified.
 
+For my client I also used I used [node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
 
 ## Mockups
 ***
