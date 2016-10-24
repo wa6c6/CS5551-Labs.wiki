@@ -14,8 +14,8 @@ Private REST Server
 * I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make my 2 REST calls.
 
 Client
-* Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
-* I used [Node REST Client](https://www.npmjs.com/package/node-rest-client) to make the REST call to my Server.
+* Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
+* I used [Node REST Client](https://www.npmjs.com/package/node-rest-client) to make the REST call to my Private REST Server.
 
 ## Mockups
 ***
