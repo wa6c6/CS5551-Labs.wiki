@@ -5,7 +5,7 @@
 **Question:** Lab 9 requirements can be found [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/CS5551-Lab9.docx).
 
 **Solution:**
-I created a "private" server that accepts a [JSON request] () containing an **English** word or phrase. It makes two REST calls. The first calls Nutrino's [Bad Word Filter API](https://market.mashape.com/neutrinoapi/bad-word-filter) to see if the word or phrase contains any "bad" words (If any are found they are converted to a string of "*" characters).  The second, takes the resulting word or phrase and calls a REST instance of [IBM's Watson Development Cloud - Language Translator] (http://www.ibm.com/watson/developercloud/language-translator.html), which translates the English word or phrase into **Spanish**.  The server replies to the client with the following [JSON]().
+I created a "private" server that accepts a [JSON request] () containing an **English** word or phrase. It makes two REST calls. The first calls Nutrino's [Bad Word Filter API](https://market.mashape.com/neutrinoapi/bad-word-filter) to see if the word or phrase contains any "bad" words (If any are found they are converted to a string of "\*" characters).  The second, takes the resulting word or phrase and calls a REST instance of [IBM's Watson Development Cloud - Language Translator] (http://www.ibm.com/watson/developercloud/language-translator.html), which translates the English word or phrase into **Spanish**.  The server replies to the client with the following [JSON]().
 
 Private REST Server
 * Per the requirements, I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
