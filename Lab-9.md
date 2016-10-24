@@ -23,7 +23,7 @@ The first thing the user would see is the **Home** page:
 
 ![Home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-home.png)
 
-To translate to Spanish the user just needs to enter the word or phrase and click **Translate to Spanish":
+To translate to Spanish the user just needs to enter the word or phrase and click **Translate to Spanish**:
 
 ![translate](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-translate.png)
 
