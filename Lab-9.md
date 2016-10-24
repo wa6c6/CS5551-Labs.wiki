@@ -5,7 +5,7 @@
 **Question:** Lab 9 requirements can be found [here](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/CS5551-Lab9.docx).
 
 **Solution:**
-I create a server that will call the ? Api and ? API .
+I created a server that will accept a JSON object containing a word or phrase, make a call to the ? Api to see if it contains any "bad" words.  Any "bad" words will be converted to a string of "*" characters.
 
 Server
 * Per the requirements - I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
