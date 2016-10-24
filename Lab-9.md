@@ -7,9 +7,13 @@
 **Solution:**
 I create a server that will call the ? Api and ? API .
 
-For my server (per the requirements) I used [node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express). Additionally I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make the 2 REST calls that the requirements specified.
+Server
+* Per the requirements - I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express).
+* I used [Unirest](https://www.npmjs.com/package/unirest) and [Watson Developer Cloud Node.js SDK](https://www.npmjs.com/package/watson-developer-cloud#language-translator) to make my 2 REST calls.
 
-For my client I also used I used [node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
+Client
+* I used [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express)
+* I used [Node REST Client](https://www.npmjs.com/package/node-rest-client) to make the REST call to my Server.
 
 ## Mockups
 ***
