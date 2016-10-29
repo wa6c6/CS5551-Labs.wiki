@@ -20,17 +20,21 @@ The user can either click on the like to sign up, in which case they will be dir
 
 ## Mockups
 ***
-The first thing the user would see is the **Home** page:
+The first thing the user would see is the **Login** page.  From here the user can either login, if they are registered, or click the link to register if they are not.
 
-![Home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-home.png)
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_login.png)
 
-To translate to Spanish the user just needs to enter the word or phrase and click **Translate to Spanish**:
+If the user is not registered or they enter a username/password they will be directed to the **Registration** page:
 
-![translate](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-translate.png)
+![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_register.png)
 
-If the user enters a "bad" word it will appear as a series of "\*" in the output:
+Once a registered user logs in, or an unregistered user is registerd, they will be directed to the **Users** page, where they can view all the users in the DB:
 
-![translate-bad](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/mock-translate-bad-word.png)
+![users](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_users.png)
+
+From the **Users** page they can click on any user and view their **User Details*.  From the this page the user can update the current user, delete them, or go back to the **Users** page.
+
+![user_details](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_user_details.png)
 
 ## Screen Shots
 ***
