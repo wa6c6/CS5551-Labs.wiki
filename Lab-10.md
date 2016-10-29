@@ -23,22 +23,22 @@ The first thing the user would see is the _**Login**_ page.  From here the user 
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_login.png)
 
-If the user is not registered or they enter a invalid username/password they will be directed to the **Registration** page.
+If the user is not registered or they enter a invalid username/password they will be directed to the _**Registration**_ page.
 
 ![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_register.png)
 
-Once a registered user logs in, or an unregistered user is registered, they will be directed to the **Users** page, where they can view all the users in the DB:
+Once a registered user logs in, or an unregistered user is registered, they will be directed to the _**Users**_ page, where they can view all the users in the DB:
 
 ![users](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_users.png)
 
-From the **Users** page they can click on any user and view their **User Details**.  From the this page the user can update the current user, delete them, or go back to the **Users** page.
+From the _**Users**_ page they can click on any user and view their _**User Details**_.  From the this page the user can update the current user, delete them, or go back to the _**Users**_ page.
 
 ![user_details](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_user_details.png)
 
 ## Screen Shots
 ***
 
-**Login**
+_**Login**_
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/login.png)
 
 _**Registration:**_
