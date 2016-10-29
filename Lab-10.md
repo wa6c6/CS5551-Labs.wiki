@@ -14,9 +14,11 @@ The REST service I built leverages the [Node.js](https://nodejs.org/en/), and [E
 **Work Flow**
 
 1. Registered User
+
 If the user is registered they need to simply enter their username and password and click login.  The rest service will authenticate them and if they are not registered they will be directed to a registration page.  If they are registered they will be taken to a page that lists all users in the mongoDB.  From this user page they can click on anyone and they will be taken to the user details.  From here they can update the user, delete the user or go back to the list of users.
 
 2. Un-Registered User
+
 The user can either click on the like to sign up, in which case they will be directed to the register page, or they can try to enter a username and password.  The REST will try to authenticate them but since they don't exist in the DB it will redirect the user to the registration page. Once they are registered they will be taken to the users page, which lists all the users, and from there the functionality is the same as for a registered user.
 
 
