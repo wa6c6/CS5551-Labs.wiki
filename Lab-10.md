@@ -34,7 +34,7 @@ Once a registered user logs in, or an unregistered user is registered, they will
 
 ![users](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_users.png)
 
-From the **Users** page they can click on any user and view their **User Details*.  From the this page the user can update the current user, delete them, or go back to the **Users** page.
+From the **Users** page they can click on any user and view their **User Details**.  From the this page the user can update the current user, delete them, or go back to the **Users** page.
 
 ![user_details](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_user_details.png)
 
