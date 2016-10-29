@@ -8,9 +8,11 @@
 I created a REST service, and deployed it to the [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/), that performs CRUD operations on a MongoDB instance.  I have a single "user" collection, in the MongoDB, that stores BSON documents containing user information, things like first name, last name etc.
  
 **REST Service**
+
 The REST service I built leverages the [Node.js](https://nodejs.org/en/), and [Express](https://www.npmjs.com/package/express) framework. I used [mongoDB](https://www.npmjs.com/package/mongodb) as the Node.js Mongo DB driver, as it is the "offical" driver from Mongo.
 
 **Work Flow**
+
 1. Registered User
 If the user is registered they need to simply enter their username and password and click login.  The rest service will authenticate them and if they are not registered they will be directed to a registration page.  If they are registered they will be taken to a page that lists all users in the mongoDB.  From this user page they can click on anyone and they will be taken to the user details.  From here they can update the user, delete the user or go back to the list of users.
 
