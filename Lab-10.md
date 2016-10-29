@@ -17,6 +17,9 @@ The REST service I built leverages the [Node.js](https://nodejs.org/en/), and [E
 
 2. **Un-Registered User** - The user can either click on the like to sign up, in which case they will be directed to the register page, or they can try to enter a username and password.  The REST will try to authenticate them but since they don't exist in the DB it will redirect the user to the registration page. Once they are registered they will be taken to the users page, which lists all the users, and from there the functionality is the same as for a registered user.
 
+**NOTE:**
+All fields are update-able _**except**_ email and password.
+
 ## Mockups
 ***
 The first thing the user would see is the _**Login**_ page.  From here the user can either login, if they are registered, or click the link to register if they are not.
