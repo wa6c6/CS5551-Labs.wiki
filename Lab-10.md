@@ -19,7 +19,7 @@ The REST service I built leverages the [Node.js](https://nodejs.org/en/), and [E
 
 ## Mockups
 ***
-The first thing the user would see is the **Login** page.  From here the user can either login, if they are registered, or click the link to register if they are not.
+The first thing the user would see is the _**Login**_ page.  From here the user can either login, if they are registered, or click the link to register if they are not.
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_login.png)
 
@@ -53,3 +53,5 @@ _**User Details:**_
 
 ![user_details](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/user_details.png)
 
+_**MongoDB**_
+[mongodb](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mongo-insert.png)
