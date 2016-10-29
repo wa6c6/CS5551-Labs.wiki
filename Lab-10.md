@@ -41,12 +41,17 @@ From the **Users** page they can click on any user and view their **User Details
 ## Screen Shots
 ***
 
-![Home](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/home.png)
+**Login**
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/login.png)
 
-_**Translate:**_
+_**Registration:**_
 
-![translate](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/translate.png)
+![registration](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/registration.png)
 
-_**Translate Bad Word:**_
+_**Users:**_
 
-![translate-bad](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_9/Documentation/translate-bad-word.png)
+![users](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/users.png)
+
+_**User Details:**_
+
+![user_details]https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/user_details.png
