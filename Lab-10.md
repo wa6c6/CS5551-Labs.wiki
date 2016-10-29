@@ -26,6 +26,10 @@ The first thing the user would see is the _**Login**_ page.  From here the user 
 
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_login.png)
 
+If the user enters an invalid _**password**_ they will see a _**Login Error**_ page.
+
+![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_login_error.png)
+
 If the user is not registered or they enter a invalid username/password they will be directed to the _**Registration**_ page.
 
 ![register](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/mock_register.png)
@@ -43,6 +47,9 @@ From the _**Users**_ page they can click on any user and view their _**User Deta
 
 _**Login**_
 ![login](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/login.png)
+
+_**Login Error**_
+![login_error](https://github.com/wa6c6/CS5551-Labs/blob/master/lab_10/Documentation/login_error.png)
 
 _**Registration:**_
 
